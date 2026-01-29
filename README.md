@@ -1,2 +1,2 @@
-# My-First-Project
-V.C
+Group 2
+L3 SOD
